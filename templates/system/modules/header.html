@@ -1,0 +1,24 @@
+{% include 'system/modules/sidebar.html' %}
+<header>
+    <nav class="main-color-bg">
+        <div class="nav-wrapper">
+            <a href="#" data-activates="slide-out" class="button-collapse show-on-large waves-effect"><i class="material-icons">menu</i></a>
+            <div class="col left hide-on-med-and-down">
+                <a href="<?=URL?>projects" class="breadcrumb">АИС</a>
+                <a href="<?=$url = ((!empty($_SERVER['HTTPS'])) ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']?>" class="breadcrumb"><?=$page_title?></a>
+            </div>
+            <a href="<?=$url = ((!empty($_SERVER['HTTPS'])) ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']?>" class="brand-logo right" style="margin-right: 64px;"><?=$page_title?></a>
+            <ul class="right <!--hide-on-med-and-down--> menu-list">
+                <!--<li><a href="<?/*=URL*/?>projects">Проекты</a></li>
+                <li><a href="<?/*=URL*/?>users">Пользователи</a></li>-->
+                <li>
+                    <a href="<?=URL?>auth/logout"><i class="material-icons">logout</i></a>
+                    <!--<a href="#" data-activates="dropdown" class="dropdown-trigger waves-effect"><i class="material-icons">settings</i></a><ul id="dropdown" class="dropdown-content" style="white-space: nowrap; opacity: 1; left: 567.125px; position: absolute; top: 65.175px; display: none;">
+                        <li><a href="#!">one</a></li>
+                        <li><a href="#!">two</a></li>
+                    </ul>-->
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>

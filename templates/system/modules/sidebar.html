@@ -1,0 +1,30 @@
+<ul id="slide-out" class="side-nav" style="transform: translateX(-100%);">
+    <li>
+        <div class="user-view">
+            <div class="background" style="background-image: linear-gradient(to top, #a7a6cb 0%, #8989ba 52%, #8989ba 100%);"></div>
+            <span class="white-text name" style="font-size: 16px;">
+                <!-- <?=$_SESSION['user_last_name']?> <?=$_SESSION['user_first_name']?> <?=$_SESSION['user_patronymic']?> -->
+            </span>
+            <span class="white-text role" style="font-size: 15px;">
+                <!-- <?=$_SESSION['role_title']?> -->
+            </span>
+        </div>
+    </li>
+    <li><a class="waves-effect" href="<?=URL?>projects"><i class="material-icons">description</i>Список проектов</a></li>
+    <li><div class="divider"></div></li>
+    <!-- <?php if ($_SESSION['role'] == 1 || $_SESSION['role'] == 2):?> -->
+        <li><a class="subheader">Администрирование</a></li>
+        <li><a class="waves-effect" href="<?=URL?>create"><i class="material-icons">edit_document</i>Создать проект</a></li>
+        <li><a class="waves-effect" href="<?=URL?>projects"><i class="material-icons">description</i>Проекты</a></li>
+        <li><a class="waves-effect" href="<?=URL?>users"><i class="material-icons">people</i>Пользователи</a></li>
+        <li><a class="waves-effect" href="<?=URL?>reports"><i class="material-icons">assignment</i>Отчёты</a></li>
+        <li><div class="divider"></div></li>
+    <!-- <?php endif;?> -->
+    <!--<li><a class="subheader">Проекты</a></li>
+    <li><a class="waves-effect" href="<?/*=URL*/?>projects"><i class="material-icons">description</i>Проекты</a></li>
+    <li><div class="divider"></div></li>-->
+    <li><a class="subheader">Аккаунт</a></li>
+    <li><a class="waves-effect" href="<?=URL?>guide"><i class="material-icons">book</i>Руководство</a></li>
+    <li><a class="waves-effect" href="<?=URL?>settings"><i class="material-icons">manage_accounts</i>Настройки</a></li>
+    <li><a class="waves-effect" href="<?=URL?>auth/logout"><i class="material-icons">logout</i>Выйти из аккаунта</a></li>
+</ul>

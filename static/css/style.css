@@ -1,0 +1,322 @@
+:root{
+    --main-color: #0D63F3;
+    --main-color-dark: #3565B6;
+    --main-color-light: #d9eaf7;
+
+    --main-color-invalid: #F44336;
+    --main-color-valid: #4CAF50;
+
+    --fully-implemented:#56a557;
+    --implemented-to-a-greater-extent:#9cc27f;
+    --partially-implemented:#ed7802;
+    --not-implemented:#d85433;
+
+    --scrollbarBG: #FFF;
+    --thumbBG: #90A4AE;
+}
+*::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+}
+body {
+    scrollbar-width: thin;
+    scrollbar-color: var(--thumbBG) var(--scrollbarBG);
+}
+*::-webkit-scrollbar-track {
+    background: var(--scrollbarBG);
+}
+*::-webkit-scrollbar-thumb {
+    background-color: var(--thumbBG) ;
+    border-radius: 6px;
+    border: 3px solid var(--scrollbarBG);
+}
+.divider{
+    background-color: #e0e0e0 !important;
+}
+input {outline: none;}
+input#editbox{
+    all: unset !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+textarea#editbox{
+    all: unset !important;
+    width: 100% !important;
+    height: 100% !important;
+    word-wrap:break-word !important;
+}
+.caption{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+td.edit{
+    padding: 0;
+    word-wrap:break-word !important;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    height: 100%;
+    background-color: white;
+}
+main{
+    margin-top: 7.5rem;
+    height: 100%;
+}
+.row .col{
+    padding: 0 !important;
+}
+.result:after{
+    content: '%';
+}
+.fully-implemented{
+    color: #000;
+    background: var(--fully-implemented);
+}
+.implemented-to-a-greater-extent{
+    color: #000;
+    background: var(--implemented-to-a-greater-extent);
+}
+.partially-implemented{
+    color: #000;
+    background: var(--partially-implemented);
+}
+.not-implemented{
+    color: #000;
+    background: var(--not-implemented);
+}
+.main-color-text{
+    color: var(--main-color);
+}
+.error-color-text{
+    color: var(--main-color-invalid) !important;
+}
+.success-color-text{
+    color: var(--main-color-valid) !important;
+}
+.main-color-bg{
+    background: var(--main-color);
+}
+/*Шапка*/
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+}
+header nav{
+    border-radius: 0px 0px 43px 43px;
+}
+header.no-radius nav{
+    border-radius: 0px;
+}
+header .menu-list li:last-child [data-activates="dropdown"]{
+    border-radius: 0px 0px 43px 0px;
+}
+header.no-radius .menu-list li:last-child [data-activates="dropdown"]{
+    border-radius: 0px;
+}
+header .menu-list li:last-child a{
+    border-radius: 0px 0px 43px 0px;
+}
+header.no-radius .menu-list li:last-child a{
+    border-radius: 0px;
+}
+/*Шапка*/
+
+/*Авторизация*/
+.form-container{
+
+}
+.form-container form{
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.top-border-auth{
+    border-top: 5px solid var(--main-color);
+}
+/*Авторизация*/
+/*Элементы формы*/
+.add_form_field{
+    width: 100%;
+    height: 100%;
+}
+.left-border{
+    border-left: 5px solid var(--main-color); border-radius: 0.50rem !important; padding: 0 1rem;
+}
+.chips .input:focus {
+    border: 0 !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+}
+/*input:not([type]):focus:not([readonly]), input[type=text]:not(.browser-default):focus:not([readonly]), input[type=password]:not(.browser-default):focus:not([readonly]), input[type=email]:not(.browser-default):focus:not([readonly]), input[type=url]:not(.browser-default):focus:not([readonly]), input[type=time]:not(.browser-default):focus:not([readonly]), input[type=date]:not(.browser-default):focus:not([readonly]), input[type=datetime]:not(.browser-default):focus:not([readonly]), input[type=datetime-local]:not(.browser-default):focus:not([readonly]), input[type=tel]:not(.browser-default):focus:not([readonly]), input[type=number]:not(.browser-default):focus:not([readonly]), input[type=search]:not(.browser-default):focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly]){
+    border-color: var(--main-color) !important;
+    box-shadow: 0 1px 0 0 var(--main-color) !important;
+}*/
+input.error:focus{
+    border-color: var(--main-color-invalid) !important;
+    box-shadow: 0 1px 0 0 var(--main-color-invalid) !important;
+}
+input.success:focus{
+    border-color: var(--main-color-valid) !important;
+    box-shadow: 0 1px 0 0 var(--main-color-valid) !important;
+}
+div.input-field label{
+    color: var(--main-color);
+}
+.btn-large, .btn{
+    /*background: var(--main-color) !important;*/
+}
+.form-container input[type=submit]{
+    margin-top: 1rem;
+}
+input[type=submit]:hover{
+    transition: 0.5s;
+    background: var(--main-color-dark) !important;
+}
+input[type=button]:hover{
+    transition: 0.5s;
+    background: var(--main-color-dark) !important;
+}
+input[type="checkbox"]:checked + label:before{
+    border-right: 2px solid var(--main-color) !important;
+    border-bottom: 2px solid var(--main-color)!important;
+}
+a.create-project:hover{
+    background: #fff !important;
+    color: var(--main-color);
+}
+form.search-in-table .input-field{
+    margin-top: 0rem;
+}
+/*Элементы формы*/
+/*Таблица*/
+div.container-table{
+    width: 90%;
+    margin: 0 auto;
+}
+th,td{
+    max-width: 40rem;
+    /*padding: 10px 5px!important;*/
+}
+td label{
+    margin-top: 7px;
+}
+div.table-footer{
+    margin-top: 3rem;
+}
+.select-number{
+    top:-12px;
+    width: 30px;
+}
+.select-number .select-dropdown{
+    text-align: center;
+}
+.select-number span.caret{
+    display: none;
+}
+table.border>thead>tr>th {
+    border-right: 1px solid #d0d0d0;
+    border-left: 1px solid #d0d0d0;
+    border-top: 1px solid #d0d0d0;
+    cursor: default;
+}
+table.border>tbody>tr>td, th {
+    border-left: 1px solid #d0d0d0;
+    border-right: 1px solid #d0d0d0;
+}
+table.project th{
+    width: 5rem;
+}
+table.border>tbody>tr>th:first-child {
+    cursor: default;
+    border-right: 1px solid #d0d0d0;
+    border-left: 1px solid #d0d0d0;
+}
+table.border>tbody>tr>td:last-child {
+    /*cursor: default;*/
+    border-right: 1px solid #d0d0d0;
+    border-left: 1px solid #d0d0d0;
+}
+table.border>tfoot>tr>td, th {
+    border-right: 1px solid #d0d0d0;
+}
+table.border>tfoot>tr>td, table.border>tfoot>tr>th:first-child {
+    cursor: default;
+    border-right: 1px solid #d0d0d0;
+    border-left: 1px solid #d0d0d0;
+    border-bottom: 1px solid #d0d0d0;
+}
+td>span.badge{
+    height: 100% !important;
+}
+td.edit{
+    cursor: cell;
+    position: relative;
+}
+th.edit{
+    cursor: cell !important;
+}
+table.border>tbody>tr>  td.important::after{
+    position: absolute;
+    padding: 0;
+    top: 0.5rem;
+    right: 0.5rem;
+    border: 2px solid var(--main-color-invalid);
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    font-size: 0.8rem;
+    line-height: 15px;
+    font-weight: 900;
+    color: var(--main-color-invalid);
+    content: 'i';
+}
+/*table.border>tbody>tr>td.important::after{
+    position: absolute;
+    padding: 0;
+    top: 0.5rem;
+    right: 0.5rem;
+    border: 2px solid var(--main-color-invalid);
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    font-size: 0.8rem;
+    line-height: 15px;
+    font-weight: 900;
+    color: var(--main-color-invalid);
+    content: '!';
+}*/
+tr.internal_table td, tr.internal_table th{
+    text-align: center !important;
+    vertical-align: top;
+    padding: 0;
+    border: 0 !important;
+    width: 33%;
+}
+tr.internal_table{
+    border-bottom: 0 !important;
+}
+tr.internal_table:hover{
+    background: none !important;
+}
+/*Таблица*/
+
+/*Табы*/
+.tabs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    /*justify-content: center;*/
+}
+/*Табы*/
+
+.margin-null{
+    margin-left: 0!important;
+ }
